@@ -103,16 +103,39 @@
         <div class="project-card">
             <h3>mtapi</h3>
             <div class="tech-stack"><span>Go</span><span>Kotlin</span><span>Android</span></div>
-            <p>Android HTTP bridge с 60+ API эндпоинтами, debug-оверлеем и встроенным браузером.</p>
+            <p>HTTP bridge to Android API — local REST on 127.0.0.1:7788, no PC, no root. 30+ endpoints (battery, camera, SMS, sensors, logcat).</p>
             <a href="https://github.com/x2v0/mtapi" class="btn" target="_blank">GitHub</a>
         </div>
         <div class="project-card">
             <h3>w2a</h3>
             <div class="tech-stack"><span>Go</span><span>Termux</span><span>CI/CD</span></div>
-            <p>Инструмент для сборки Android APK прямо на телефоне (Termux) с шаблонами и встроенным AI-чатом.</p>
-            <a href="#" class="btn" style="background:#666; cursor:not-allowed;">В разработке</a>
+            <p>Swiss knife for APK. Инструмент для сборки Android APK прямо на телефоне (Termux). Инспекция, diff, baseline, strings.</p>
+            <a href="https://github.com/x2v0/w2a" class="btn" target="_blank">GitHub</a>
         </div>
-        <!-- Добавляй сюда новые активные проекты -->
+        <div class="project-card">
+            <h3>deepsick</h3>
+            <div class="tech-stack"><span>Go</span><span>Android</span><span>MCP</span><span>LLM</span></div>
+            <p>Free, endless DeepSeek access via WebView bridge. AI-агент на телефоне (MCP, сборка APK).</p>
+            <a href="https://github.com/x2v0/deepsick" class="btn" target="_blank">GitHub</a>
+        </div>
+        <div class="project-card">
+            <h3>goshell-android</h3>
+            <div class="tech-stack"><span>Java</span><span>Go</span><span>Android</span></div>
+            <p>Go server inside Android APK + WebView UI + SAF bridge (no JNI/NDK, no external permissions).</p>
+            <a href="https://github.com/x2v0/goshell-android" class="btn" target="_blank">GitHub</a>
+        </div>
+        <div class="project-card">
+            <h3>dsh-builder</h3>
+            <div class="tech-stack"><span>Python</span><span>GitHub Actions</span></div>
+            <p>DSH builder for Android. 100% on GitHub Actions.</p>
+            <a href="https://github.com/x2v0/dsh-builder" class="btn" target="_blank">GitHub</a>
+        </div>
+        <div class="project-card">
+            <h3>blog</h3>
+            <div class="tech-stack"><span>Python</span><span>GitHub Pages</span></div>
+            <p>Блог о технологиях, Android и минимализме. 100% vibe-coding на телефоне.</p>
+            <a href="https://github.com/x2v0/blog" class="btn" target="_blank">GitHub</a>
+        </div>
     </div>
 
     <!-- БЛОК 2: МЕДИЦИНСКИЕ / НАСЛЕДИЕ -->
@@ -164,7 +187,7 @@
                 const grid = document.getElementById('repos-grid');
                 
                 // Исключаем проекты, которые мы уже показали вручную (активные и медицинские)
-                const excludeList = ['mtapi', 'w2a', 'x2v0.github.io', 'EBTfilm', 'AlignPatient', 'TM'];
+                const excludeList = ['mtapi', 'w2a', 'deepsick', 'goshell-android', 'dsh-builder', 'blog', 'x2v0.github.io', 'EBTfilm', 'AlignPatient', 'TM'];
                 
                 const archivedRepos = repos
                     .filter(r => !r.fork && !excludeList.includes(r.name))
